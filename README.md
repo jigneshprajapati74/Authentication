@@ -1,16 +1,51 @@
-# React + Vite
+📘 Authentication App (React + Tailwind CSS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple authentication project built using React, React Router DOM, and Tailwind CSS.
+The project includes a Login page, Registration page, and a Profile page where users can update their details.
+All user data is stored in LocalStorage, so no backend is required.
 
-Currently, two official plugins are available:
+This project is created as a part of an assignment and demonstrates basic authentication flow in React.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Features
 
-## React Compiler
+User Registration
+Users can register with their name, email, and password.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+User Login
+Validates credentials from LocalStorage.
 
-## Expanding the ESLint configuration
+Profile Page
+Displays user details and allows updating name and email.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+LocalStorage Data Handling
+Stores and updates user data inside the browser.
+
+React Router Navigation
+Easy navigation between Login, Register, and Profile pages.
+
+Tailwind CSS UI
+Clean and responsive UI using Tailwind.
+
+🛠 Tech Stack
+
+React
+
+React Router DOM
+
+Tailwind CSS
+
+LocalStorage (for saving user data)
+
+## 📌 Setup Instructions
+
+### Authentication
+
+```bash
+npm install
+npm start
+```
+
+🤝 Author
+
+Jignesh Prajapati
+MERN Stack Developer
